@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>VOX Cinemas PM System</title>
+<meta name="description" content="Performance Management System for VOX Cinemas Abu Dhabi Branch Operations">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- LOADER -->
+<div id="loader"><div class="loader-inner"><div class="loader-ring"></div><span class="loader-text">VOX CINEMAS</span></div></div>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- NAV DOTS -->
+<nav class="nav-dots" id="navDots"></nav>
+
+<!-- SLIDE CONTROLS -->
+<button class="slide-btn slide-btn--prev" id="prevBtn" aria-label="Previous">&#8593;</button>
+<button class="slide-btn slide-btn--next" id="nextBtn" aria-label="Next">&#8595;</button>
+<div class="slide-counter" id="slideCounter">01 / 15</div>
+
+<!-- ====== SLIDES ====== -->
+<main class="presentation" id="presentation">
+
+<!-- 1 HERO -->
+<section class="slide active" data-index="0" id="hero">
+<canvas id="particlesCanvas"></canvas>
+<div class="hero-overlay"></div>
+<div class="slide-content hero-content">
+<span class="hero-tag">Majid Al Futtaim Entertainment</span>
+<h1 class="hero-title">Performance Management<br>System</h1>
+<p class="hero-sub">VOX Cinemas Abu Dhabi Branch Operations</p>
+<p class="hero-desc">Strategic HR Analytics &amp; Employee Performance Framework</p>
+<button class="cta-btn" onclick="goToSlide(1)">Explore Presentation <span>&rarr;</span></button>
+<div class="hero-kpis">
+<div class="hero-kpi"><span class="counter" data-target="4.3">0</span><small>Overall Score</small></div>
+<div class="hero-kpi"><span class="counter" data-target="93">0</span><small>CSAT %</small></div>
+<div class="hero-kpi"><span class="counter" data-target="15">0</span><small>KPIs Tracked</small></div>
+<div class="hero-kpi"><span class="counter" data-target="5">0</span><small>Strategic Goals</small></div>
+</div>
+</div>
+</section>
+
+<!-- 2 OPERATIONAL CHALLENGES -->
+<section class="slide" data-index="1" id="challenges">
+<div class="bg-orb bg-orb--1"></div>
+<div class="slide-content">
+<span class="section-label">02 &mdash; Context</span>
+<h2 class="section-title">Operational Challenges</h2>
+<p class="section-intro">Weekend blockbuster screenings significantly increase concession traffic and customer queue pressure, demanding stronger supervisory coordination.</p>
+<div class="challenge-grid">
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#9201;</div><h3>Queue Congestion</h3><p>Peak screenings create bottlenecks at ticket counters and concessions.</p></div>
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#9888;</div><h3>Complaint Escalation</h3><p>Delayed resolution leads to negative reviews and customer churn.</p></div>
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#8593;</div><h3>Upselling Gaps</h3><p>Inconsistent concession upselling impacts revenue targets.</p></div>
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#9881;</div><h3>Accountability</h3><p>Lack of clear KPIs makes performance tracking difficult.</p></div>
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#128337;</div><h3>Shift Coordination</h3><p>Peak evening sessions require dynamic staff scheduling.</p></div>
+<div class="glass-card challenge-card" data-anim="up"><div class="card-icon">&#9889;</div><h3>Service Delays</h3><p>Blockbuster releases overwhelm standard service capacity.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 3 COMPANY OVERVIEW -->
+<section class="slide" data-index="2" id="company">
+<div class="bg-orb bg-orb--2"></div>
+<div class="slide-content split-layout">
+<div class="split-left">
+<span class="section-label">03 &mdash; Organization</span>
+<h2 class="section-title">Company Overview</h2>
+<p>VOX Cinemas, operated by Majid Al Futtaim Entertainment, is the largest cinema chain in the MENA region. The Abu Dhabi branch delivers premium entertainment experiences in a high-traffic, customer-service-intensive environment.</p>
+<p>Branch-level performance directly influences customer retention, brand perception, and regional revenue targets.</p>
+</div>
+<div class="split-right">
+<div class="glass-card info-card"><div class="info-num">600+</div><div>Screens across MENA</div></div>
+<div class="glass-card info-card"><div class="info-num">50+</div><div>Locations Regionally</div></div>
+<div class="glass-card info-card"><div class="info-num">10K+</div><div>Employees</div></div>
+<div class="glass-card info-card"><div class="info-num">#1</div><div>MENA Cinema Brand</div></div>
+</div>
+</div>
+</section>
+
+<!-- 4 STRATEGIC GOALS -->
+<section class="slide" data-index="3" id="goals">
+<div class="bg-orb bg-orb--1"></div>
+<div class="slide-content">
+<span class="section-label">04 &mdash; Strategy</span>
+<h2 class="section-title">Strategic Goals</h2>
+<div class="goals-grid">
+<div class="glass-card goal-card"><div class="goal-icon">&#9733;</div><h3>Customer Satisfaction</h3><p>Elevate CSAT scores through service excellence</p><div class="goal-metric"><span class="counter" data-target="93">0</span>%</div></div>
+<div class="glass-card goal-card"><div class="goal-icon">&#36;</div><h3>Increase Revenue</h3><p>Drive concession upselling &amp; premium services</p><div class="goal-metric">+<span class="counter" data-target="15">0</span>%</div></div>
+<div class="glass-card goal-card"><div class="goal-icon">&#9881;</div><h3>Operational Efficiency</h3><p>Reduce queue times &amp; streamline workflows</p><div class="goal-metric">-<span class="counter" data-target="20">0</span>%</div></div>
+<div class="glass-card goal-card"><div class="goal-icon">&#10084;</div><h3>Customer Loyalty</h3><p>Strengthen repeat visits &amp; brand advocacy</p><div class="goal-metric"><span class="counter" data-target="88">0</span>%</div></div>
+<div class="glass-card goal-card"><div class="goal-icon">&#9650;</div><h3>Employee Productivity</h3><p>Boost individual &amp; team output metrics</p><div class="goal-metric"><span class="counter" data-target="4.3">0</span>/5</div></div>
+</div>
+</div>
+</section>
+
+<!-- 5 PM PROCESS -->
+<section class="slide" data-index="4" id="process">
+<div class="slide-content">
+<span class="section-label">05 &mdash; Framework</span>
+<h2 class="section-title">Performance Management Process</h2>
+<div class="timeline">
+<div class="tl-item" data-anim="up"><div class="tl-num">01</div><div class="tl-text">Strategic Goals</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">02</div><div class="tl-text">Dept. Objectives</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">03</div><div class="tl-text">SMART Goals</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">04</div><div class="tl-text">KPI Assignment</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">05</div><div class="tl-text">Monitoring</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">06</div><div class="tl-text">Feedback</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">07</div><div class="tl-text">Mid-Year Review</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">08</div><div class="tl-text">Final Appraisal</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">09</div><div class="tl-text">Rewards</div></div>
+<div class="tl-item" data-anim="up"><div class="tl-num">10</div><div class="tl-text">Continuous Cycle</div></div>
+</div>
+</div>
+</section>
+
+<!-- 6 KPI ALIGNMENT -->
+<section class="slide" data-index="5" id="kpi-alignment">
+<div class="bg-orb bg-orb--2"></div>
+<div class="slide-content">
+<span class="section-label">06 &mdash; Alignment</span>
+<h2 class="section-title">Strategic KPI Alignment</h2>
+<div class="alignment-flow">
+<div class="align-level"><div class="glass-card align-card align-top">Company Goals</div></div>
+<div class="align-arrow">&#8595;</div>
+<div class="align-level"><div class="glass-card align-card">Department Objectives</div></div>
+<div class="align-arrow">&#8595;</div>
+<div class="align-level align-level--wide">
+<div class="glass-card align-card align-kpi">CSAT Score</div>
+<div class="glass-card align-card align-kpi">Queue Time</div>
+<div class="glass-card align-card align-kpi">Upsell Rate</div>
+<div class="glass-card align-card align-kpi">Complaint Speed</div>
+<div class="glass-card align-card align-kpi">Attendance</div>
+</div>
+<div class="align-arrow">&#8595;</div>
+<div class="align-level align-level--wide">
+<div class="glass-card align-card align-outcome">Higher Retention</div>
+<div class="glass-card align-card align-outcome">Increased Profit</div>
+<div class="glass-card align-card align-outcome">Consistency</div>
+<div class="glass-card align-card align-outcome">Development</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 7 JOB DESCRIPTION -->
+<section class="slide" data-index="6" id="job-description">
+<div class="slide-content">
+<span class="section-label">07 &mdash; Role Profile</span>
+<h2 class="section-title">Customer Service Supervisor</h2>
+<div class="jd-layout">
+<div class="jd-col">
+<h3 class="jd-heading">Key Responsibilities</h3>
+<div class="glass-card jd-item">Supervise daily customer service operations</div>
+<div class="glass-card jd-item">Resolve escalated customer complaints</div>
+<div class="glass-card jd-item">Monitor &amp; report team KPIs</div>
+<div class="glass-card jd-item">Coach &amp; develop frontline staff</div>
+<div class="glass-card jd-item">Support revenue generation initiatives</div>
+</div>
+<div class="jd-col">
+<h3 class="jd-heading">Core Competencies</h3>
+<div class="glass-card jd-item comp">Customer Service Excellence</div>
+<div class="glass-card jd-item comp">Communication &amp; Interpersonal Skills</div>
+<div class="glass-card jd-item comp">Leadership &amp; Team Management</div>
+<div class="glass-card jd-item comp">Operational Efficiency</div>
+<div class="glass-card jd-item comp">Conflict Resolution</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 8 SMART GOALS -->
+<section class="slide" data-index="7" id="smart-goals">
+<div class="bg-orb bg-orb--1"></div>
+<div class="slide-content">
+<span class="section-label">08 &mdash; Goal Tracking</span>
+<h2 class="section-title">SMART Goals Tracking</h2>
+<div class="smart-grid">
+<div class="glass-card smart-card">
+<h3>Customer Satisfaction</h3><p>Increase CSAT score by 10% within 6 months</p>
+<div class="progress-track"><div class="progress-bar-inner" data-width="78"></div></div><span class="progress-label">78% Complete</span>
+</div>
+<div class="glass-card smart-card">
+<h3>Upselling Conversion</h3><p>Increase upselling conversion rate by 15%</p>
+<div class="progress-track"><div class="progress-bar-inner" data-width="65"></div></div><span class="progress-label">65% Complete</span>
+</div>
+<div class="glass-card smart-card">
+<h3>Queue Waiting Time</h3><p>Reduce average queue wait by 20%</p>
+<div class="progress-track"><div class="progress-bar-inner" data-width="85"></div></div><span class="progress-label">85% Complete</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 9 APPRAISAL -->
+<section class="slide" data-index="8" id="appraisal">
+<div class="slide-content">
+<span class="section-label">09 &mdash; Evaluation</span>
+<h2 class="section-title">Performance Appraisal System</h2>
+<div class="appraisal-layout">
+<div class="appraisal-chart"><canvas id="radarChart" width="360" height="360"></canvas></div>
+<div class="appraisal-info">
+<div class="glass-card criteria-card"><span class="cw">30%</span>Customer Service Quality</div>
+<div class="glass-card criteria-card"><span class="cw">25%</span>Revenue Contribution</div>
+<div class="glass-card criteria-card"><span class="cw">20%</span>Team Leadership</div>
+<div class="glass-card criteria-card"><span class="cw">15%</span>Operational Efficiency</div>
+<div class="glass-card criteria-card"><span class="cw">10%</span>Attendance &amp; Punctuality</div>
+<div class="rating-scale">
+<span>1 Poor</span><span>2 Needs Improvement</span><span>3 Meets</span><span>4 Exceeds</span><span>5 Outstanding</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 10 REWARDS -->
+<section class="slide" data-index="9" id="rewards">
+<div class="bg-orb bg-orb--2"></div>
+<div class="slide-content">
+<span class="section-label">10 &mdash; Outcomes</span>
+<h2 class="section-title">Reward &amp; Development Framework</h2>
+<div class="rewards-grid">
+<div class="glass-card reward-card reward-gold"><div class="reward-range">4.5 &ndash; 5.0</div><div class="reward-label">Outstanding</div><p>AED 2,000 Bonus + Promotion Eligibility</p></div>
+<div class="glass-card reward-card reward-silver"><div class="reward-range">4.0 &ndash; 4.49</div><div class="reward-label">Exceeds</div><p>AED 1,000 Bonus + Recognition Award</p></div>
+<div class="glass-card reward-card reward-bronze"><div class="reward-range">3.0 &ndash; 3.99</div><div class="reward-label">Meets</div><p>Merit Increment + Development Plan</p></div>
+<div class="glass-card reward-card reward-red"><div class="reward-range">Below 3.0</div><div class="reward-label">Improvement</div><p>Performance Improvement Plan (PIP)</p></div>
+</div>
+<div class="dev-programs">
+<div class="glass-card dev-card">Leadership Training</div>
+<div class="glass-card dev-card">Conflict-Resolution Coaching</div>
+<div class="glass-card dev-card">Communication Workshops</div>
+<div class="glass-card dev-card">Customer Service Mastery</div>
+</div>
+</div>
+</section>
+
+<!-- 11 DASHBOARD -->
+<section class="slide" data-index="10" id="dashboard">
+<div class="slide-content">
+<span class="section-label">11 &mdash; Analytics</span>
+<h2 class="section-title">KPI Analytics Dashboard</h2>
+<div class="dash-top">
+<div class="glass-card dash-kpi"><div class="dash-val"><span class="counter" data-target="4.30">0</span></div><small>Overall Score</small></div>
+<div class="glass-card dash-kpi"><div class="dash-val highlight">Team Leadership</div><small>Highest KPI</small></div>
+<div class="glass-card dash-kpi"><div class="dash-val warn">Customer Service</div><small>Lowest KPI</small></div>
+<div class="glass-card dash-kpi"><div class="dash-val"><span class="counter" data-target="4.4">0</span></div><small>Avg Rating</small></div>
+</div>
+<div class="dash-charts">
+<div class="glass-card chart-wrap"><h4>Customer Satisfaction Trend</h4><canvas id="lineChart" width="500" height="220"></canvas></div>
+<div class="glass-card chart-wrap"><h4>Queue Time Trend (min)</h4><canvas id="barChart" width="500" height="220"></canvas></div>
+<div class="glass-card chart-wrap chart-wrap--sm"><h4>KPI Distribution</h4><canvas id="donutChart" width="220" height="220"></canvas></div>
+</div>
+</div>
+</section>
+
+<!-- 12 ETHICS -->
+<section class="slide" data-index="11" id="ethics">
+<div class="bg-orb bg-orb--1"></div>
+<div class="slide-content">
+<span class="section-label">12 &mdash; Impact</span>
+<h2 class="section-title">Ethical &amp; Sustainable Outcomes</h2>
+<div class="ethics-layout">
+<div class="glass-card ethics-panel">
+<h3>Ethical Contributions</h3>
+<ul><li>Fair &amp; transparent evaluation</li><li>Reduced subjective bias</li><li>Accountability through KPIs</li><li>Objective performance measurement</li><li>Equal development opportunities</li></ul>
+</div>
+<div class="glass-card ethics-panel">
+<h3>Sustainable Contributions</h3>
+<ul><li>Employee retention improvement</li><li>Continuous learning culture</li><li>Operational consistency</li><li>Long-term customer loyalty</li><li>Workforce capability building</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 13 CONCLUSION -->
+<section class="slide" data-index="12" id="conclusion">
+<div class="slide-content conclusion-content">
+<span class="section-label">13 &mdash; Summary</span>
+<h2 class="section-title">Conclusion</h2>
+<div class="conclusion-points">
+<div class="glass-card conc-card" data-anim="up">The PM system strategically aligns employee performance with VOX Cinemas' business objectives.</div>
+<div class="glass-card conc-card" data-anim="up">KPI-driven evaluation ensures accountability, fairness, and operational excellence.</div>
+<div class="glass-card conc-card" data-anim="up">Continuous feedback loops drive sustained improvement in customer experience.</div>
+<div class="glass-card conc-card" data-anim="up">Reward frameworks motivate high performance and long-term employee development.</div>
+</div>
+<p class="conc-tagline">"Employee performance directly supports business strategy."</p>
+</div>
+</section>
+
+<!-- 14 TEAM -->
+<section class="slide" data-index="13" id="team">
+<div class="bg-orb bg-orb--2"></div>
+<div class="slide-content">
+<span class="section-label">14 &mdash; Team</span>
+<h2 class="section-title">Team Members</h2>
+<p class="section-intro">HRM Performance Management Project</p>
+<div class="team-grid">
+<div class="glass-card team-card"><div class="team-avatar">A</div><h3>Student Name</h3><p>Student ID: XXXXXXX</p><small>Course: HRM301 &mdash; Human Resource Management</small></div>
+<div class="glass-card team-card"><div class="team-avatar">B</div><h3>Student Name</h3><p>Student ID: XXXXXXX</p><small>Course: HRM301 &mdash; Human Resource Management</small></div>
+<div class="glass-card team-card"><div class="team-avatar">C</div><h3>Student Name</h3><p>Student ID: XXXXXXX</p><small>Course: HRM301 &mdash; Human Resource Management</small></div>
+<div class="glass-card team-card"><div class="team-avatar">D</div><h3>Student Name</h3><p>Student ID: XXXXXXX</p><small>Course: HRM301 &mdash; Human Resource Management</small></div>
+</div>
+</div>
+</section>
+
+<!-- 15 REFERENCES -->
+<section class="slide" data-index="14" id="references">
+<div class="slide-content">
+<span class="section-label">15 &mdash; References</span>
+<h2 class="section-title">References</h2>
+<div class="ref-list">
+<div class="glass-card ref-card"><p>Majid Al Futtaim. (2024). <em>VOX Cinemas &mdash; About us.</em> https://www.voxcinemas.com</p></div>
+<div class="glass-card ref-card"><p>O*NET OnLine. (2024). <em>Customer Service Supervisors.</em> U.S. Department of Labor. https://www.onetonline.org</p></div>
+<div class="glass-card ref-card"><p>CIPD. (2024). <em>Performance management: An introduction.</em> Chartered Institute of Personnel and Development. https://www.cipd.org</p></div>
+<div class="glass-card ref-card"><p>OrangeHRM. (2024). <em>Performance management module.</em> https://www.orangehrm.com</p></div>
+<div class="glass-card ref-card"><p>LinkedIn. (2024). <em>VOX Cinemas company profile.</em> https://www.linkedin.com/company/vox-cinemas</p></div>
+<div class="glass-card ref-card"><p>GulfTalent. (2024). <em>Cinema operations roles in the UAE.</em> https://www.gulftalent.com</p></div>
+</div>
+</div>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
